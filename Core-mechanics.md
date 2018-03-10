@@ -1,0 +1,25 @@
+- You're part of a hunter pair
+- Hunters have no shields, and so instead have a lot of health
+- Getting hit in armor absorbs some damage
+- Arm shield blocks all incoming damage from the front *while standing still*
+	- Take standard armor damage when moving
+	- Explosives do reduced damage while standing still, full damage while moving
+	- Getting shot in the fleshy orange bits does extra damage
+		- make fleshy hit sound obvious so players know they're taking critical damage
+- Player and buddy support covenant squads
+	- drawing fire
+	- tanking damage
+	- smoking enemies out with explosive shots
+- Multiple paths through the level
+- dynamic objectives
+- Some doors are locked until a terminal or power source is destroyed
+- Sometimes given additional weapons
+- All guns have charge that recharges over time
+
+(may require additional scripting / not possible)
+- Standing near your buddy lets you both regenerate health slowly
+- Upgrades can improve max health pool and battery
+- Override flashlight button to command buddy
+	- if on terrain, go there
+	- if on enemy or objective, get in firing range and engage
+	- if held, regroup and follow player
