@@ -1,0 +1,15 @@
+- Mostly marines
+	- Assault rifle
+		- throws more grenades than usual
+	- Shotguns
+		- Try to flank and get in close
+	- Sniper rifles
+		- Stand far back, hang out in elevated areas and choke points
+	- Warthog drivers and gunners
+		- These would need to only show up in areas with cover to avoid obnoxious splatter deaths
+	- Possibly a scorpion with a broken main gun (coax only)
+		- Would be a pseudo-boss
+	- Maybe medics and engineers?
+		- Would need to be marked with a custom texture and obvious effect
+- Possibly a few spartans?
+	- Boss fight maybe?
