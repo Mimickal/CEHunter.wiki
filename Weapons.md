@@ -1,14 +1,10 @@
-All weapons will share the same base cannon model with the same animation origin.
-
-This allows us to have the "weapon ready" animation show minor weapon-specific changes.
-
+All weapons will share the same base cannon model with the same animation origin.  
+This allows us to have the "weapon ready" animation show minor weapon-specific changes.  
 Each beam has its own unique color and look.
 
 
-Experiment with alt-fire to see how complex we can get stuff.
-
-We might be able to combine some of this stuff into something more intelligent.
-
+Experiment with alt-fire to see how complex we can get stuff.  
+We might be able to combine some of this stuff into something more intelligent.  
 Alt-fire might just need to be dedicated to raising the shield, sadly.
 
 
