@@ -26,3 +26,5 @@ Alt-fire might just need to be dedicated to raising the shield, sadly.
 	- Red, yellow?
 	- full auto plasma bolts
 	- alt fire plasma shotgun
+- Human machine gun?
+ - if this ends up being fun, maybe in another level
