@@ -7,7 +7,7 @@ Experiment with alt-fire to see how complex we can get stuff.
 We might be able to combine some of this stuff into something more intelligent.  
 Alt-fire might just need to be dedicated to raising the shield, sadly.
 
-NOTE  
+**NOTE**  
 All weapons should be given 255 starting, max, and loaded ammo in order to work with the HUD properly.  
 Scale ammo usage per-weapon.
 
